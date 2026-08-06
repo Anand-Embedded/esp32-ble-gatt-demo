@@ -1,0 +1,11 @@
+# Enable Bluetooth with the NimBLE host stack (lighter weight than Bluedroid,
+# the default recommendation for a peripheral-only project like this one).
+
+CONFIG_BT_ENABLED=y
+CONFIG_BT_NIMBLE_ENABLED=y
+CONFIG_BT_NIMBLE_ROLE_PERIPHERAL=y
+CONFIG_BT_NIMBLE_ROLE_CENTRAL=n
+CONFIG_BT_NIMBLE_ROLE_OBSERVER=n
+CONFIG_BT_NIMBLE_ROLE_BROADCASTER=n
+CONFIG_BT_NIMBLE_MAX_CONNECTIONS=1
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=8192

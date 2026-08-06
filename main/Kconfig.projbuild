@@ -1,0 +1,14 @@
+menu "BLE GATT Demo Configuration"
+
+    config DEMO_BLE_DEVICE_NAME
+        string "BLE advertised device name"
+        default "ESP32-GATT-DEMO"
+
+    config DEMO_LED_GPIO
+        int "LED GPIO number"
+        default 2
+        help
+            GPIO driving the status LED. Most ESP32 dev boards have an
+            onboard LED on GPIO2.
+
+endmenu
