@@ -1,7 +1,7 @@
 /*
  * ESP32 BLE GATT demo
  * --------------------
- * Portfolio / proof-of-concept piece: advertises a custom GATT service with
+ * Proof of concept: advertises a custom GATT service with
  * one readable+notifiable "sensor" characteristic (simulated reading,
  * updates every 2s) and one writable "control" characteristic that drives
  * the onboard LED. Uses the NimBLE host stack.

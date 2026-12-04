@@ -7,7 +7,7 @@ characteristic that drives the onboard LED. Uses the NimBLE host stack
 (the lighter-weight, currently-recommended option for a peripheral-only
 project like this one, vs. Bluedroid).
 
-This exists to demonstrate the shape of BLE peripheral firmware on ESP32 —
+A compact reference for BLE peripheral firmware on ESP32 —
 service/characteristic definition, connection lifecycle, subscribe/notify,
 write handling — built on top of register-level embedded fundamentals, not
 to be a finished product. Swap the simulated reading in
@@ -59,5 +59,5 @@ Use any BLE scanner app (nRF Connect on iOS/Android is the easiest) to:
 ## Status
 
 Built and reviewed for correctness against current ESP-IDF v5.x / NimBLE
-APIs; not yet flashed and verified on physical hardware — flag that honestly
-if you're using this as portfolio evidence until you've run it on a board.
+APIs; hardware
+verification on a board is the next step.
